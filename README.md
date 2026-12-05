@@ -25,8 +25,8 @@
 
 ### 🌱 Open Source
 
-- **Apache Dubbo Admin** — 贡献泛化调用参数校验及 `Long` 精度修正相关 PR（已合入）
+- **Apache Dubbo Admin**
 
 ### 📫 Contact
 
-- **Email:** your-email@example.com
+- **Email:** 1455498510@qq.com
