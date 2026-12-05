@@ -1,33 +1,111 @@
-# Hi, I'm Qianlin 👋
+ <div align="center">
 
-合肥工业大学 2029 届软件工程本科生，专注 **Go 后端开发** 与 **分布式系统**。
+# Qianlin
 
-## 🛠 Tech Stack
+### Go Backend Developer · Distributed Systems · AI Infrastructure
 
-- **Languages:** Go, C++
-- **Backend & Storage:** Gin, GORM, MySQL, Redis, Kafka, JWT
-- **Infra & Tools:** Docker, Linux, Protobuf, Git
+Building reliable backend systems and exploring distributed computing.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
+[![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Software Engineering Undergraduate
+- 💻 Focused on **Go Backend Development**
+- ⚙️ Interested in **Distributed Systems & Network Programming**
+- 🤖 Exploring **AI Agent Runtime & AI Infrastructure**
+- 🌱 Learning through building systems and contributing to open source.
 
 ## 🚀 Featured Projects
 
-### [Go-Server](https://github.com/Qianlin1455/Go-Server) — 基于 GitHub 源码导入的异步 AI 问答服务
-`Go` · `Gin` · `GORM` · `MySQL` · `Redis` · `Kafka` · `Docker`
-- **异步一致性：** 基于 **Kafka + MySQL Transactional Outbox** 实现仓库源码版本化异步导入，保障任务投递与状态一致。
-- **并发与幂等控制：** 结合 MySQL 唯一约束、Redis `SETNX`、**Lease Token** 与 CAS 状态机，解决高并发下的重复提交、任务租约与异常接管问题。
-- **高可用与证据问答：** 实现支持 `Retry-After` 的指数退避重试、Worker 优雅关闭，以及基于 `EvidenceID` 校验的源码证据问答。
+### 01. [Go-Server](https://github.com/Qianlin1455/Go-Server)
 
-### [Distributed_KV_Storage_System](https://github.com/Qianlin1455/Distributed_KV_Storage_System) — 基于 Raft 的分布式 KV 存储系统
-`C++17` · `Protobuf` · `Raft`
-- 独立实现 Raft 核心协议（Leader 选举、日志复制、多数派提交、Fast Backup 与快照接口）。
-- 基于 `fsync` + `rename` 实现日志与元数据的原子持久化，支持客户端请求幂等去重与线性一致性读。
+**Asynchronous Source Import & AI-powered Code Q&A**
 
-> 其他底层练习项目：[MPRPC](https://github.com/Qianlin1455/MPRPC)（基于 TCP + Protobuf 的轻量级 C++ RPC 框架）
+A Go backend system for asynchronous GitHub repository importing and evidence-grounded code Q&A.
 
-## 🌱 Open Source
+- Transactional Outbox + Kafka for reliable asynchronous messaging.
+- Redis + MySQL for idempotency, caching and rate limiting.
+- Lease Token, retry and recovery mechanisms for fault-tolerant workers.
+- Evidence-based AI Q&A with server-side citation validation.
 
-- **Apache Dubbo Admin** — 贡献泛化调用参数校验及 `Long` 精度修正相关 PR（已合入） <!-- 建议补充 PR 链接，如 [#xxxx](https://github.com/apache/dubbo-admin/pull/xxxx) -->
+**Engineering Results**
 
-## 📫 Contact
+- 8-worker stress test: 192/192 tasks completed.
+- Throughput improved from 1.769 to 54.412 tasks/min after concurrency and deadlock optimizations.
 
-- **GitHub:** [@Qianlin1455](https://github.com/Qianlin1455)
-- **Email:** 1455498510@qq.com
+`Go` `Gin` `MySQL` `Redis` `Kafka`
+
+### 02. [Distributed KV Storage](https://github.com/Qianlin1455/Distributed_KV_Storage_System)
+
+**Raft-based Distributed Key-Value Storage**
+
+A C++ distributed KV store built around the Raft consensus algorithm.
+
+- Leader Election, Log Replication and Majority Commit.
+- Fast Backup and conflict resolution.
+- Linearizable reads with Read Barrier.
+- Request deduplication and state machine.
+- Raft persistence and recovery.
+
+`C++17` `Raft` `Protobuf` `RPC`
+
+### 03. [MPRPC](https://github.com/Qianlin1455/MPRPC)
+
+**Lightweight C++ RPC Framework**
+
+A lightweight RPC framework built on TCP and Protocol Buffers.
+
+- Custom RPC framing and serialization.
+- Service and method registration.
+- Synchronous and asynchronous RPC calls.
+- Timeout handling and shared IO thread pool.
+
+`C++17` `TCP` `Protobuf` `Muduo`
+
+## 🌟 Open Source Contributions
+
+**Apache Dubbo Admin**
+
+[PR #1653 — Generic Invoke Improvements](https://github.com/apache/dubbo-admin/pull/1653)
+
+- Fixed `char` default value generation.
+- Improved overloaded method matching in UI Mock.
+- Added Vue / MSW automated tests.
+- Integrated frontend unit tests into CI.
+
+## 🧰 Technology
+
+| Category | Technologies |
+|:--|:--|
+| Languages | Go, C++17, Python |
+| Backend | Gin, GORM, MySQL, Redis, Kafka |
+| Networking | TCP, RPC, Protobuf, gRPC |
+| Infrastructure | Linux, Docker, Git |
+| Interests | Distributed Systems, Microservices, Agent Runtime |
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Qianlin1455&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qianlin1455&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Build reliable systems. Understand how things work.**
+
+</div>
