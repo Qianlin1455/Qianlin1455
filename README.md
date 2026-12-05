@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Qianlin profile header" src="./assets/header-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/profile-header.svg" alt="Qianlin — Go Backend · Distributed Systems · AI Infrastructure" width="100%" />
 </p>
 
 <p align="center">
